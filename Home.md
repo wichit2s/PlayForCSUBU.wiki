@@ -52,6 +52,7 @@ Result jsonResult = ok(json);
 Result htmlResult = ok("<h1>Hello World!</h1>").as("text/html");
 
   * Setting HTTP response headers : การตั้งค่าส่วนหัวการตอบสนอง HTTP
+
 ```java
 public Result index() {
    response().setHeader(CACHE_CONTROL, "max-age=3600");
